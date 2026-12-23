@@ -46,4 +46,9 @@
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0D1117?style=for-the-badge)
 ![Redes](https://img.shields.io/badge/Redes-0D1117?style=for-the-badge&logo=cisco&logoColor=white)
 
+<img src="./h-contato.svg" alt="Contato" width="35%">
+
+<a href="https://www.linkedin.com/in/rafaelolucena/">
+  <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge" alt="LinkedIn">
+</a>
 ---
