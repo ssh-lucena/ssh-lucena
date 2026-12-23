@@ -8,14 +8,36 @@
 🇺🇸 QA assistant in the insurance industry, with testing focused on software quality and AppSec. I keep specializing in Information Security and bring that mindset into my daily work and studies.
 
 ## Certificações e formação
-- Segurança Cibernética, FIAP (em andamento)
-- Técnico em Redes de Computadores, CEAP
-- CCNA v7, módulos 1 a 3 (curso)
-- Scrum: Agilidade em seu Projeto, Alura
-- Cloud Security, Alura (em andamento)
+- Segurança Cibernética - FIAP (em andamento)
+- Técnico em Redes de Computadores - CEAP
+- CCNAv7 — Introduction to Networks
+- CCNAv7 — Switching, Routing, and Wireless Essentials
+- CCNAv7 — Enterprise Networking, Security, and Automation
+- Scrum: Agilidade em seu Projeto - Alura
+- Linux para cibersegurança: administração, shell scripting e Kali Linux - Alura
 
-## Stack
-**AppSec:** OWASP, testes de segurança e de API
-**SegInfo:** análise de logs, resposta a incidentes, hardening
-**Automação e código:** Playwright, Selenium, Python, Bash, SQL
-**Infra:** Linux, Windows Server, redes
+## 🛠️ Stack
+
+**AppSec**<br>
+![OWASP](https://img.shields.io/badge/OWASP-0D1117?style=for-the-badge&logo=owasp&logoColor=white)
+![Testes de Segurança](https://img.shields.io/badge/Testes_de_Segurança-0D1117?style=for-the-badge)
+![Testes de API](https://img.shields.io/badge/Testes_de_API-0D1117?style=for-the-badge)
+
+**SegInfo**<br>
+![Análise de Logs](https://img.shields.io/badge/Análise_de_Logs-0D1117?style=for-the-badge)
+![Resposta a Incidentes](https://img.shields.io/badge/Resposta_a_Incidentes-0D1117?style=for-the-badge)
+![Hardening](https://img.shields.io/badge/Hardening-0D1117?style=for-the-badge)
+
+**Automação e código**<br>
+![Playwright](https://img.shields.io/badge/Playwright-0D1117?style=for-the-badge)
+![Selenium](https://img.shields.io/badge/Selenium-0D1117?style=for-the-badge&logo=selenium&logoColor=white)
+![Python](https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-0D1117?style=for-the-badge&logo=gnubash&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-0D1117?style=for-the-badge)
+
+**Infra**<br>
+![Linux](https://img.shields.io/badge/Linux-0D1117?style=for-the-badge&logo=linux&logoColor=white)
+![Windows Server](https://img.shields.io/badge/Windows_Server-0D1117?style=for-the-badge)
+![Redes](https://img.shields.io/badge/Redes-0D1117?style=for-the-badge&logo=cisco&logoColor=white)
+
+---
