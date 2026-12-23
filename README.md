@@ -8,7 +8,7 @@
 🇺🇸 QA assistant in the insurance industry, with testing focused on software quality and AppSec. I keep specializing in Information Security and bring that mindset into my daily work and studies.
 
 <p align="center">
-  <img src="./formacao.svg" alt="Certificações e formação" width="100%">
+  <img src="./h-formacao.svg" alt="Certificações e formação" width="100%">
 </p>
 
 ![Cisco](https://img.shields.io/badge/Cisco_NetAcad-000000?style=for-the-badge&logo=cisco&logoColor=F5C518)
