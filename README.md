@@ -22,7 +22,7 @@
 [✓] Alura  Scrum: Agilidade em seu Projeto
 [✓] Alura  Linux para cibersegurança: shell scripting e Kali Linux
 ```
-## 🛠️ Stack
+<img src="./stack.svg" alt="Stack" width="35%">
 
 **AppSec**<br>
 ![OWASP](https://img.shields.io/badge/OWASP-0D1117?style=for-the-badge&logo=owasp&logoColor=white)
