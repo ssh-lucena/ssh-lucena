@@ -8,30 +8,21 @@
 🇺🇸 QA assistant in the insurance industry, with testing focused on software quality and AppSec. I keep specializing in Information Security and bring that mindset into my daily work and studies.
 
 ## Certificações e formação
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h4 align="center">🏛️ Formação</h4>
-      <p><b>Segurança Cibernética</b><br><sub>FIAP · em andamento</sub></p>
-      <p><b>Técnico em Redes de Computadores</b><br><sub>CEAP</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h4 align="center">📚 Alura</h4>
-      <p><b>Scrum</b><br><sub>Agilidade em seu Projeto</sub></p>
-      <p><b>Linux para cibersegurança</b><br><sub>Administração, shell scripting e Kali Linux</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2">
-      <h4 align="center">🌐 Cisco · CCNAv7</h4>
-      <p align="center">
-        Introduction to Networks<br>
-        Switching, Routing, and Wireless Essentials<br>
-        Enterprise Networking, Security, and Automation
-      </p>
-    </td>
-  </tr>
-</table>
+## 📜 Certificações e formação
+
+![Cisco](https://img.shields.io/badge/Cisco_NetAcad-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
+![Alura](https://img.shields.io/badge/Alura-051933?style=for-the-badge)
+![FIAP](https://img.shields.io/badge/FIAP-ED145B?style=for-the-badge)
+
+```diff
+! [~] FIAP — Segurança Cibernética (em andamento)
++ [✓] CEAP — Técnico em Redes de Computadores
++ [✓] Cisco NetAcad — CCNA: Introduction to Networks (ITN)
++ [✓] Cisco NetAcad — CCNA: Switching, Routing & Wireless Essentials (SRWE)
++ [✓] Cisco NetAcad — CCNA: Enterprise Networking, Security & Automation (ENSA)
++ [✓] Alura — Scrum: Agilidade em seu Projeto
++ [✓] Alura — Linux para cibersegurança: shell scripting e Kali Linux
+```
 ## 🛠️ Stack
 
 **AppSec**<br>
