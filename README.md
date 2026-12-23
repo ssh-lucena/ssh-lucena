@@ -7,21 +7,20 @@
 
 🇺🇸 QA assistant in the insurance industry, with testing focused on software quality and AppSec. I keep specializing in Information Security and bring that mindset into my daily work and studies.
 
-## Certificações e formação
-## 📜 Certificações e formação
+## 🦇 Certificações e formação
 
-![Cisco](https://img.shields.io/badge/Cisco_NetAcad-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white)
-![Alura](https://img.shields.io/badge/Alura-051933?style=for-the-badge)
-![FIAP](https://img.shields.io/badge/FIAP-ED145B?style=for-the-badge)
+![Cisco](https://img.shields.io/badge/Cisco_NetAcad-000000?style=for-the-badge&logo=cisco&logoColor=F5C518)
+![Alura](https://img.shields.io/badge/Alura-000000?style=for-the-badge&logoColor=F5C518)
+![FIAP](https://img.shields.io/badge/FIAP-000000?style=for-the-badge)
 
-```diff
-! [~] FIAP — Segurança Cibernética (em andamento)
-+ [✓] CEAP — Técnico em Redes de Computadores
-+ [✓] Cisco NetAcad — CCNA: Introduction to Networks (ITN)
-+ [✓] Cisco NetAcad — CCNA: Switching, Routing & Wireless Essentials (SRWE)
-+ [✓] Cisco NetAcad — CCNA: Enterprise Networking, Security & Automation (ENSA)
-+ [✓] Alura — Scrum: Agilidade em seu Projeto
-+ [✓] Alura — Linux para cibersegurança: shell scripting e Kali Linux
+```text
+[~] FIAP   Segurança Cibernética (em andamento)
+[✓] CEAP   Técnico em Redes de Computadores
+[✓] Cisco  CCNA: Introduction to Networks (ITN)
+[✓] Cisco  CCNA: Switching, Routing & Wireless Essentials (SRWE)
+[✓] Cisco  CCNA: Enterprise Networking, Security & Automation (ENSA)
+[✓] Alura  Scrum: Agilidade em seu Projeto
+[✓] Alura  Linux para cibersegurança: shell scripting e Kali Linux
 ```
 ## 🛠️ Stack
 
