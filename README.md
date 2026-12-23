@@ -3,8 +3,6 @@
 </p>
 
 ## Sobre mim
-
-## Sobre mim
 🇧🇷 Assistente de QA no setor de seguros, com testes voltados para qualidade de software e AppSec. Sigo me especializando em Segurança da Informação e levando esse olhar para meu dia a dia e meus estudos.
 
 🇺🇸 QA assistant in the insurance industry, with testing focused on software quality and AppSec. I keep specializing in Information Security and bring that mindset into my daily work and studies.
