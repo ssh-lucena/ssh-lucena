@@ -51,4 +51,4 @@
 <a href="https://www.linkedin.com/in/rafaelolucena/">
   <img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge" alt="LinkedIn">
 </a>
----
+
